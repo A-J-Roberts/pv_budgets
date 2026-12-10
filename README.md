@@ -1,0 +1,3 @@
+# This repository is in accompaniment to the article titled, "Ekman-Driven Salt Transport as a Key Mechanism for Open-Ocean Polynya Formation at Maud Rise", published in Science Advances, 2024.
+
+Please begin by opening the two Ipython notebooks: published_figures_CC.ipynb and SIC_comparison.ipynb. These two notebooks have all the analyses and plots that were used in the study. Please reach out to me, Aditya Narayanan (adityarn@gmail.com) if you have any further queries.

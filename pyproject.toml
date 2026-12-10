@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "pv_budgets"
+version = "0.1.0"
+dependencies = [
+    "numpy",
+    "xarray",
+]
+[tool.setuptools]
+packages = ["pv_budgets"]
+package-dir = {"pv_budgets" = "."}
